@@ -1,0 +1,146 @@
+[
+    {
+        "name": "Metasploit",
+        "category": "Penetration Testing",
+        "type": "Framework",
+        "description": "Penetration testing framework for developing and executing exploit code.",
+        "icon": "fas fa-terminal",
+        "proficiency": 95,
+        "website": "https://www.metasploit.com"
+    },
+    {
+        "name": "Burp Suite",
+        "category": "Web Security",
+        "type": "Proxy Tool",
+        "description": "Web application security testing platform with proxy, scanner, and various extensions.",
+        "icon": "fas fa-spider",
+        "proficiency": 92,
+        "website": "https://portswigger.net/burp"
+    },
+    {
+        "name": "Nmap",
+        "category": "Network Security",
+        "type": "Scanner",
+        "description": "Network discovery and security auditing tool for identifying hosts and services.",
+        "icon": "fas fa-network-wired",
+        "proficiency": 90,
+        "website": "https://nmap.org"
+    },
+    {
+        "name": "Wireshark",
+        "category": "Network Security",
+        "type": "Analyzer",
+        "description": "Network protocol analyzer for capturing and analyzing network traffic.",
+        "icon": "fas fa-eye",
+        "proficiency": 88,
+        "website": "https://www.wireshark.org"
+    },
+    {
+        "name": "OWASP ZAP",
+        "category": "Web Security",
+        "type": "Scanner",
+        "description": "Open-source web application security scanner for finding vulnerabilities.",
+        "icon": "fas fa-shield-alt",
+        "proficiency": 85,
+        "website": "https://www.zaproxy.org"
+    },
+    {
+        "name": "Aircrack-ng",
+        "category": "Wireless Security",
+        "type": "Suite",
+        "description": "Wireless network security auditing tools for WiFi network testing.",
+        "icon": "fas fa-wifi",
+        "proficiency": 82,
+        "website": "https://www.aircrack-ng.org"
+    },
+    {
+        "name": "SQLMap",
+        "category": "Web Security",
+        "type": "Automation",
+        "description": "Automated SQL injection and database takeover tool.",
+        "icon": "fas fa-database",
+        "proficiency": 90,
+        "website": "https://sqlmap.org"
+    },
+    {
+        "name": "John the Ripper",
+        "category": "Password Security",
+        "type": "Cracker",
+        "description": "Fast password cracker for various hash types and encryption algorithms.",
+        "icon": "fas fa-key",
+        "proficiency": 85,
+        "website": "https://www.openwall.com/john"
+    },
+    {
+        "name": "Hashcat",
+        "category": "Password Security",
+        "type": "Cracker",
+        "description": "Advanced password recovery tool supporting multiple hash types and GPU acceleration.",
+        "icon": "fas fa-unlock-alt",
+        "proficiency": 88,
+        "website": "https://hashcat.net"
+    },
+    {
+        "name": "Volatility",
+        "category": "Digital Forensics",
+        "type": "Framework",
+        "description": "Memory forensics framework for extracting digital artifacts from volatile memory.",
+        "icon": "fas fa-memory",
+        "proficiency": 80,
+        "website": "https://www.volatilityfoundation.org"
+    },
+    {
+        "name": "Autopsy",
+        "category": "Digital Forensics",
+        "type": "Platform",
+        "description": "Digital forensics platform for disk image analysis and investigation.",
+        "icon": "fas fa-microscope",
+        "proficiency": 83,
+        "website": "https://www.autopsy.com"
+    },
+    {
+        "name": "Ghidra",
+        "category": "Reverse Engineering",
+        "type": "Framework",
+        "description": "Software reverse engineering framework developed by NSA.",
+        "icon": "fas fa-code",
+        "proficiency": 78,
+        "website": "https://ghidra-sre.org"
+    },
+    {
+        "name": "IDA Pro",
+        "category": "Reverse Engineering",
+        "type": "Disassembler",
+        "description": "Interactive disassembler and debugger for reverse engineering.",
+        "icon": "fas fa-file-code",
+        "proficiency": 75,
+        "website": "https://www.hex-rays.com"
+    },
+    {
+        "name": "Kali Linux",
+        "category": "Penetration Testing",
+        "type": "OS",
+        "description": "Linux distribution designed for digital forensics and penetration testing.",
+        "icon": "fab fa-linux",
+        "proficiency": 95,
+        "website": "https://www.kali.org"
+    },
+    {
+        "name": "Splunk",
+        "category": "Security Operations",
+        "type": "SIEM",
+        "description": "Security information and event management platform for log analysis.",
+        "icon": "fas fa-chart-line",
+        "proficiency": 80,
+        "website": "https://www.splunk.com"
+    },
+    {
+        "name": "ELK Stack",
+        "category": "Security Operations",
+        "type": "SIEM",
+        "description": "Elasticsearch, Logstash, and Kibana stack for log management and analysis.",
+        "icon": "fas fa-search",
+        "proficiency": 82,
+        "website": "https://www.elastic.co"
+    }
+]

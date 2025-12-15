@@ -1,0 +1,38 @@
+[
+    {
+        "period": "2020 - Present",
+        "position": "Senior Cyber Security Consultant",
+        "company": "Security Solutions Inc.",
+        "description": "Leading penetration testing engagements and security assessments for enterprise clients. Developing custom security tools and providing expert consultation.",
+        "achievements": [
+            "Led 50+ penetration testing projects",
+            "Developed automated security testing framework",
+            "Trained 20+ junior security analysts",
+            "Reduced client security incidents by 60%"
+        ]
+    },
+    {
+        "period": "2017 - 2020",
+        "position": "Penetration Tester",
+        "company": "Cyber Defense Corp",
+        "description": "Conducted comprehensive security assessments including network, web application, and mobile penetration testing. Created detailed reports and remediation strategies.",
+        "achievements": [
+            "Identified 200+ critical vulnerabilities",
+            "Improved client security posture by 40%",
+            "Contributed to security tool development",
+            "Presented at security conferences"
+        ]
+    },
+    {
+        "period": "2014 - 2017",
+        "position": "Security Analyst",
+        "company": "Tech Security Firm",
+        "description": "Performed vulnerability assessments, security monitoring, and incident response. Analyzed security logs and investigated security incidents.",
+        "achievements": [
+            "Managed SOC operations",
+            "Responded to 100+ security incidents",
+            "Developed incident response procedures",
+            "Achieved 99.9% uptime for security monitoring"
+        ]
+    }
+]

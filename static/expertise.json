@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Penetration Testing",
+        "description": "Comprehensive security testing to identify vulnerabilities in networks, applications, and systems. Specialized in both automated and manual testing methodologies.",
+        "icon": "fas fa-bug",
+        "level": 95
+    },
+    {
+        "title": "Network Security",
+        "description": "Expert in securing network infrastructure, implementing firewalls, IDS/IPS systems, and network segmentation strategies.",
+        "icon": "fas fa-network-wired",
+        "level": 90
+    },
+    {
+        "title": "Exploit Development",
+        "description": "Developing custom exploits and proof-of-concept code for identified vulnerabilities. Experience with buffer overflows, ROP chains, and modern exploitation techniques.",
+        "icon": "fas fa-code",
+        "level": 88
+    },
+    {
+        "title": "Digital Forensics",
+        "description": "Incident investigation, malware analysis, memory forensics, and evidence collection for security incidents and legal proceedings.",
+        "icon": "fas fa-microscope",
+        "level": 85
+    },
+    {
+        "title": "Web Application Security",
+        "description": "Specialized in OWASP Top 10 vulnerabilities, API security, authentication bypass, and secure coding practices.",
+        "icon": "fas fa-globe",
+        "level": 92
+    },
+    {
+        "title": "Cloud Security",
+        "description": "Security assessment and hardening of cloud infrastructure including AWS, Azure, and GCP environments.",
+        "icon": "fas fa-cloud",
+        "level": 87
+    }
+]

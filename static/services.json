@@ -1,0 +1,129 @@
+[
+    {
+        "title": "Penetration Testing",
+        "subtitle": "Comprehensive Security Testing",
+        "icon": "fas fa-bug",
+        "description": "Professional penetration testing services to identify vulnerabilities in your systems, networks, and applications before attackers do.",
+        "features": [
+            "Network penetration testing",
+            "Web application security testing",
+            "Mobile application testing",
+            "Wireless network assessment",
+            "Social engineering testing",
+            "Physical security assessment"
+        ],
+        "deliverables": [
+            "Executive summary report",
+            "Detailed technical findings",
+            "Risk assessment matrix",
+            "Remediation recommendations",
+            "Proof of concept exploits",
+            "Follow-up testing"
+        ]
+    },
+    {
+        "title": "Vulnerability Assessment",
+        "subtitle": "Identify Security Weaknesses",
+        "icon": "fas fa-search",
+        "description": "Systematic identification and analysis of security vulnerabilities in your IT infrastructure and applications.",
+        "features": [
+            "Automated vulnerability scanning",
+            "Manual security review",
+            "Configuration assessment",
+            "Patch management review",
+            "Compliance checking",
+            "Risk prioritization"
+        ],
+        "deliverables": [
+            "Vulnerability scan reports",
+            "Risk rating matrix",
+            "Prioritized remediation plan",
+            "Compliance gap analysis",
+            "Configuration recommendations"
+        ]
+    },
+    {
+        "title": "Security Hardening",
+        "subtitle": "Strengthen Your Defenses",
+        "icon": "fas fa-shield-alt",
+        "description": "Proactive security hardening services to strengthen your systems and reduce attack surface.",
+        "features": [
+            "System hardening",
+            "Network segmentation",
+            "Access control implementation",
+            "Security policy development",
+            "Monitoring and logging setup",
+            "Incident response planning"
+        ],
+        "deliverables": [
+            "Hardening checklist",
+            "Security configuration guide",
+            "Policy documentation",
+            "Implementation roadmap",
+            "Testing and validation"
+        ]
+    },
+    {
+        "title": "SOC Consulting",
+        "subtitle": "Security Operations Center",
+        "icon": "fas fa-headset",
+        "description": "Expert consulting for building and optimizing Security Operations Centers (SOC) for effective threat detection and response.",
+        "features": [
+            "SOC design and architecture",
+            "SIEM implementation",
+            "Threat detection rules",
+            "Incident response procedures",
+            "Security analyst training",
+            "SOC maturity assessment"
+        ],
+        "deliverables": [
+            "SOC architecture design",
+            "Use case development",
+            "Playbook creation",
+            "Training materials",
+            "Maturity assessment report"
+        ]
+    },
+    {
+        "title": "Digital Forensics",
+        "subtitle": "Incident Investigation",
+        "icon": "fas fa-microscope",
+        "description": "Professional digital forensics services for incident investigation, data recovery, and evidence collection.",
+        "features": [
+            "Incident investigation",
+            "Malware analysis",
+            "Memory forensics",
+            "Disk image analysis",
+            "Network forensics",
+            "Mobile device forensics"
+        ],
+        "deliverables": [
+            "Forensic analysis report",
+            "Evidence documentation",
+            "Timeline reconstruction",
+            "Malware analysis report",
+            "Expert testimony support"
+        ]
+    },
+    {
+        "title": "Security Training",
+        "subtitle": "Build Security Awareness",
+        "icon": "fas fa-graduation-cap",
+        "description": "Comprehensive security training programs to build security awareness and technical skills within your organization.",
+        "features": [
+            "Penetration testing training",
+            "Security awareness programs",
+            "Red team training",
+            "Secure coding workshops",
+            "Incident response training",
+            "Custom training programs"
+        ],
+        "deliverables": [
+            "Training materials",
+            "Hands-on labs",
+            "Certification preparation",
+            "Assessment and evaluation",
+            "Ongoing support"
+        ]
+    }
+]

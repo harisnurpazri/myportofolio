@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "title": "Enterprise Network Penetration Test",
+        "description": "Comprehensive security assessment of enterprise network infrastructure, identifying critical vulnerabilities and providing remediation strategies.",
+        "category": "Penetration Testing",
+        "client": "Fortune 500 Company",
+        "date": "2024-01-15",
+        "icon": "fas fa-network-wired",
+        "tags": ["Network Security", "Penetration Testing", "Vulnerability Assessment"],
+        "details": "<p>Conducted a full-scale penetration test on enterprise network infrastructure covering:</p><ul><li>Network segmentation analysis</li><li>Firewall rule review</li><li>Intrusion detection system testing</li><li>Wireless network security assessment</li></ul><p><strong>Results:</strong> Identified 23 critical vulnerabilities, 45 high-risk issues, and provided comprehensive remediation roadmap.</p>"
+    },
+    {
+        "id": 2,
+        "title": "Web Application Security Audit",
+        "description": "Deep security audit of web application, including OWASP Top 10 testing, authentication bypass, and SQL injection analysis.",
+        "category": "Web Security",
+        "client": "E-Commerce Platform",
+        "date": "2024-02-20",
+        "icon": "fas fa-globe",
+        "tags": ["Web Security", "OWASP", "Application Security"],
+        "details": "<p>Comprehensive web application security audit including:</p><ul><li>OWASP Top 10 vulnerability testing</li><li>Authentication and authorization testing</li><li>SQL injection and XSS analysis</li><li>API security assessment</li></ul>"
+    },
+    {
+        "id": 3,
+        "title": "Cloud Infrastructure Security Assessment",
+        "description": "Security assessment of AWS cloud infrastructure, focusing on IAM policies, S3 bucket security, and network configurations.",
+        "category": "Cloud Security",
+        "client": "Tech Startup",
+        "date": "2024-03-10",
+        "icon": "fas fa-cloud",
+        "tags": ["Cloud Security", "AWS", "Infrastructure"],
+        "details": "<p>Cloud security assessment covering:</p><ul><li>AWS IAM policy review</li><li>S3 bucket security audit</li><li>VPC configuration analysis</li><li>CloudTrail and monitoring review</li></ul>"
+    },
+    {
+        "id": 4,
+        "title": "Mobile Application Penetration Test",
+        "description": "Security testing of iOS and Android mobile applications, including reverse engineering and API security analysis.",
+        "category": "Mobile Security",
+        "client": "FinTech Company",
+        "date": "2024-04-05",
+        "icon": "fas fa-mobile-alt",
+        "tags": ["Mobile Security", "iOS", "Android", "API Security"],
+        "details": "<p>Mobile app security assessment including:</p><ul><li>iOS app reverse engineering</li><li>Android APK analysis</li><li>API endpoint security testing</li><li>Data encryption review</li></ul>"
+    },
+    {
+        "id": 5,
+        "title": "Red Team Exercise",
+        "description": "Simulated advanced persistent threat (APT) attack scenario to test organization's detection and response capabilities.",
+        "category": "Red Team",
+        "client": "Financial Institution",
+        "date": "2024-05-12",
+        "icon": "fas fa-user-secret",
+        "tags": ["Red Team", "APT", "Incident Response"],
+        "details": "<p>Comprehensive red team exercise simulating:</p><ul><li>Initial access techniques</li><li>Lateral movement</li><li>Privilege escalation</li><li>Data exfiltration simulation</li></ul>"
+    },
+    {
+        "id": 6,
+        "title": "IoT Device Security Analysis",
+        "description": "Security assessment of IoT devices, including firmware analysis, communication protocol testing, and hardware security review.",
+        "category": "IoT Security",
+        "client": "IoT Manufacturer",
+        "date": "2024-06-18",
+        "icon": "fas fa-microchip",
+        "tags": ["IoT", "Firmware", "Hardware Security"],
+        "details": "<p>IoT security analysis covering:</p><ul><li>Firmware reverse engineering</li><li>Communication protocol analysis</li><li>Hardware security assessment</li><li>Default credential testing</li></ul>"
+    }
+]

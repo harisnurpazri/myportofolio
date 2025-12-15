@@ -1,0 +1,62 @@
+[
+    {
+        "title": "Certified Ethical Hacker (CEH)",
+        "issuer": "EC-Council",
+        "date": "2020-03-15",
+        "expiry": "2025-03-15",
+        "credential_id": "ECC123456",
+        "description": "Certified in ethical hacking methodologies, tools, and techniques for identifying and addressing security vulnerabilities.",
+        "skills": ["Penetration Testing", "Vulnerability Assessment", "Network Security", "Web Application Security"],
+        "verify_url": "https://aspen.eccouncil.org/verify"
+    },
+    {
+        "title": "Offensive Security Certified Professional (OSCP)",
+        "issuer": "Offensive Security",
+        "date": "2021-06-20",
+        "expiry": null,
+        "credential_id": "OSCP-123456",
+        "description": "Hands-on penetration testing certification demonstrating practical skills in identifying and exploiting vulnerabilities.",
+        "skills": ["Penetration Testing", "Exploit Development", "Buffer Overflow", "Privilege Escalation"],
+        "verify_url": "https://www.offensive-security.com/certifications/oscp-verify/"
+    },
+    {
+        "title": "Certified Information Systems Security Professional (CISSP)",
+        "issuer": "ISC²",
+        "date": "2022-01-10",
+        "expiry": "2027-01-10",
+        "credential_id": "123456",
+        "description": "Advanced certification covering security and risk management, asset security, security architecture, and more.",
+        "skills": ["Security Management", "Risk Assessment", "Security Architecture", "Identity Management"],
+        "verify_url": "https://www.isc2.org/verify"
+    },
+    {
+        "title": "GIAC Penetration Tester (GPEN)",
+        "issuer": "SANS/GIAC",
+        "date": "2022-09-05",
+        "expiry": "2027-09-05",
+        "credential_id": "GPEN-12345",
+        "description": "Certification demonstrating expertise in penetration testing methodologies and tools.",
+        "skills": ["Penetration Testing", "Network Exploitation", "Web App Testing", "Report Writing"],
+        "verify_url": "https://www.giac.org/verify"
+    },
+    {
+        "title": "Certified Cloud Security Professional (CCSP)",
+        "issuer": "ISC²",
+        "date": "2023-04-18",
+        "expiry": "2028-04-18",
+        "credential_id": "CCSP-123456",
+        "description": "Certification covering cloud security architecture, design, operations, and service orchestration.",
+        "skills": ["Cloud Security", "AWS Security", "Azure Security", "Cloud Architecture"],
+        "verify_url": "https://www.isc2.org/verify"
+    },
+    {
+        "title": "Certified Digital Forensics Examiner (CDFE)",
+        "issuer": "Mile2",
+        "date": "2023-11-12",
+        "expiry": null,
+        "credential_id": "CDFE-12345",
+        "description": "Certification in digital forensics methodologies, evidence collection, and investigation techniques.",
+        "skills": ["Digital Forensics", "Incident Response", "Evidence Collection", "Malware Analysis"],
+        "verify_url": null
+    }
+]
